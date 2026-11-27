@@ -1,0 +1,19 @@
+{
+  "name": "ProbaLab UB — Probabilidad y Estadística",
+  "short_name": "ProbaLab UB",
+  "description": "Laboratorio interactivo de Probabilidad y Estadística (FI-UB Cátedra Kleiner) con progreso sincronizado.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0D0F",
+  "theme_color": "#0B0D0F",
+  "lang": "es-AR",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

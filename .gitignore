@@ -1,0 +1,26 @@
+# Dependencias y builds
+node_modules/
+dist/
+coverage/
+
+# Cachés de TypeScript y Vite
+*.tsbuildinfo
+.vite/
+*.local
+
+# Variables de entorno y secretos (NUNCA subir .env reales)
+.env
+.env.*
+*.env.txt
+!.env.example
+
+# Plataforma serverless
+.netlify/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Documentos internos de desarrollo y apuntes pesados (>40 MB)
+STUDY_APP_TEMPLATE.md
+public/apuntes/*.pdf
